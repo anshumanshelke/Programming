@@ -1,0 +1,55 @@
+# 1.Write a program which accept range from user and display all numbers in between
+# that range.
+# Input :
+# Output :23
+# 2335
+# 2425262728293031
+# Input :
+# Output :10
+# 1018
+# 1112131415161718
+# Input :
+# Output :10
+# 1010Input :
+# Output :-10
+# -102
+# -9-8-7-6-5-4-3-2
+# Input :
+# Output :90 18
+# Invalid range32333435
+# -1012
+# #include<stdio.h>
+# void RangeDisplay(int iStart , int iEnd)
+# {
+# // Logic
+# }
+
+# int main()
+# {
+# int iValue1= 0, iValue2 = 0;
+# printf( " Enter starting point");
+# scanf("%d " ,&iValue1);
+# printf("Enter ending point");
+# scanf("%d",&iValue2);
+# RangeDisplay(iValue1, iValue2);
+# return 0;
+# }
+
+def RangeDisplay(Start,End):
+
+    if(End < Start):
+        print("Invalid Input")
+        return
+
+    for i in range(Start,(End+1),1):
+        print(i,end = (" "))
+    print("")
+
+def main():
+    Value1 = int(input("Enter starting point : "))
+    Value2 = int(input("Enter Ending point : "))
+
+    RangeDisplay(Value1,Value2)
+
+if __name__ == "__main__":
+    main()
