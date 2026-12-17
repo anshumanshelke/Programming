@@ -1,0 +1,29 @@
+# 2. Accept Character from user and 
+# check whether it is capital or not (A-Z). 
+# Input :  F 
+# Output :  TRUE 
+# Input :  d 
+# Output :  FALSE 
+"""
+ chr() func converts number to character
+ ord() func convrts chr to no
+"""
+
+def ChkAlpha(ch):
+    Flag = False
+
+    if(len(ch) != 1):
+        return("Please enter valid input")
+
+    if(((ch) >= "A" and (ch) <= "Z")):
+        Flag = True
+
+    return Flag
+
+def main():
+    Value = input("Enter Alphabet :")
+    Ret = ChkAlpha(Value)
+    print(Ret)
+
+if __name__ == "__main__":
+    main()
