@@ -43,7 +43,7 @@ int main()
 
     cout<<"Summation is : "<<iRet<<endl;
 
-    delete []Brr;
+    delete []Brr ;
     
     return 0;
 }
